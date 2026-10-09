@@ -9,32 +9,32 @@ const officerImages = import.meta.glob('../../assets/*/*.{webp,png,jpg,jpeg}', {
 const officerInfo = {
   "President": {
     name: 'Cyan Roberts',
-    bio: 'El presidente',
+    bio: 'Senior Mechanical Engineering student interested in aerospace and aviation.\nDream Job: Structural and Dynamic Analysis',
     imageFile: 'cyanr0.jpg', // just the filename in the officers folder
   },
   "Vice President": {
     name: 'Angelica Sandez',
-    bio: 'El vice presidente',
+    bio: 'Junior Mechanical Engineering student interested in Formula 1 racing and aerodynamics.\nDream Job: Automtotive Drag Reduction',
     imageFile: 'angelicas0.jpg',
   },
   "Treasurer": {
     name: 'Daniel Gooboian',
-    bio: 'Allergic to tape',
+    bio: 'Junior Mechanical Engineering student interested in aerospace and space systems.\nDream Job: Ablative Materials',
     imageFile: 'danielg0.jpg',
   },
   "Secretary": {
     name: 'Isaac Lay',
-    bio: 'Computer nerd',
+    bio: 'Sophomore Computer Engineering student interested in satellites and embedded systems.\nDream Job: Guidance and Navigation Controlls',
     imageFile: 'isaacl1.jpg',
   },
   "Launch Coordinator": {
     name: 'Ethan Jarocki',
-    bio: 'Head of the deep state ', //(deepstate lead)
+    bio: 'Senior Mechanical Engineering student interested in propulsion systems.\nDream Job: SExperimental Aviation', //(deepstate lead)
     imageFile: 'ethanj0.jpg',
   },
   "Propulsion Lead": {
     name: 'Levon Melkonyan',
-    bio: 'Carrot juice enthusiast',
+    bio: 'Sophomore Mechanical Engineering student interested in liquid propulsion systems.\nDream Job: Propulsion Testing / Structural Design Engineer',
     imageFile: 'levonm0.jpg',
   },
   // "K-12 Coordinator": {
@@ -86,11 +86,55 @@ function getImage(filename: string) {
     <div class="h-px w-full bg-gradient-to-r from-transparent via-brand/40 to-transparent" />
       <h3 class="text-3xl font-normal text-foreground">Our Officers and Leads.</h3>
     <section data-fadein="up" class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 gap-4">
-    {Object.entries(officerInfo).map(([position, info]) => (
-      <OfficerCard ticks={false} type={position} title={info.name} image={getImage(info.imageFile)}>
-        {info.bio}
-      </OfficerCard>
-    ))}
+    <OfficerCard ticks={false} type="President" title="Cyan Roberts" image={getImage("cyanr0.jpg")}>
+      
+      <p class="text-sm text-foreground/50">
+        Senior Mechanical Engineering student interested in aerospace and aviation.
+        <br />
+        <br />
+        <strong>Dream Job:</strong> Structural and Dynamic Analysis
+      </p>
+    </OfficerCard>
+      <OfficerCard ticks={false} type="Vice President" title="Angelica Sandez" image={getImage("angelicas0.jpg")}>
+      <p class="text-sm text-foreground/50">
+        Junior Mechanical Engineering student interested in Formula 1 racing and aerodynamics.
+        <br />
+        <br />
+        <strong>Dream Job:</strong> Automotive Drag Reduction
+      </p>
+    </OfficerCard>
+    <OfficerCard ticks={false} type="Treasurer" title="Daniel Gooboian" image={getImage("danielg0.jpg")}>
+      <p class="text-sm text-foreground/50">
+        Junior Mechanical Engineering student interested in aerospace and space systems.
+        <br />
+        <br />
+        <strong>Dream Job:</strong> Ablative Materials
+      </p>
+    </OfficerCard>
+    <OfficerCard ticks={false} type="Secretary" title="Isaac Lay" image={getImage("isaacl1.jpg")}>
+      <p class="text-sm text-foreground/50">
+        Sophomore Computer Engineering student interested in satellites and embedded systems.
+        <br />
+        <br />
+        <strong>Dream Job:</strong> Guidance and Navigation Controlls
+      </p>
+    </OfficerCard>
+    <OfficerCard ticks={false} type="Launch Coordinator" title="Ethan Jarocki" image={getImage("ethanj0.jpg")}>
+      <p class="text-sm text-foreground/50">
+        Senior Mechanical Engineering student interested in propulsion systems.
+        <br />
+        <br />
+        <strong>Dream Job:</strong> Experimental Aviation
+      </p>
+    </OfficerCard>
+    <OfficerCard ticks={false} type="Propulsion Lead" title="Levon Melkonyan" image={getImage("levonm0.jpg")}>
+      <p class="text-sm text-foreground/50">
+        Sophomore Mechanical Engineering student interested in liquid propulsion systems.
+        <br />
+        <br />
+        <strong>Dream Job:</strong> Propulsion Testing / Structural Design Engineer
+      </p>
+    </OfficerCard>  
   </section>
   </section>
 

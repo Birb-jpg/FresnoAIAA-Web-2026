@@ -20,10 +20,10 @@ import Button from '../ui/Button.astro';
         <!-- <Button href="#wikip1" variant='primary' external={true}>APPLY NOW</Button> -->
       </section>
       </Card>
-        <Card type="Planning • Research" title="Propulsion" variant="outline" btnText="Learn More" href="https://www.halfcatrocketry.com/mojave-sphinx" external={true}>
+        <Card type="Active • Research" title="Propulsion" variant="outline" btnText="Learn More" href="https://www.halfcatrocketry.com/mojave-sphinx" external={true}>
           Building Mojave Sphinx, an open-source <strong>liquid bipropellant</strong> propulsion system.
         </Card>
-        <Card type="Active • Research" title="Airbrakes">
+        <Card type="Planning • Research" title="Airbrakes">
           A method of controlling the <strong>apogee</strong> of a rocket by increasing drag with deployable surfaces.
         </Card>
    </section>
@@ -41,7 +41,7 @@ import Button from '../ui/Button.astro';
     </section>
             <div class="h-px w-full bg-gradient-to-r from-transparent via-brand/40 to-transparent" />
 
-     <h3 class="text-3xl font-normal text-foreground">Sponsors keep us going.</h3>
+     <h3 id="sponsors" class="text-3xl font-normal text-foreground">Sponsors keep us going.</h3>
     
     <ScrollingBanner speed={45} gap="gap-16" itemHeight="8rem" dim label="Our sponsors" className="py-2" pauseOnHover={false}>
       <Image src={FSAIAA} alt="AIAA Fresno State" />

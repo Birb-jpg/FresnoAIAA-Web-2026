@@ -40,28 +40,28 @@ export interface SponsorTier {
  */
 export const sponsorTiers: SponsorTier[] = [
   {
-    name: "Platinum", // Scale 1
-    blurb: "($10k+) Flagship partners",
+    name: "Platinum ($10k+)", // Scale 1
+    blurb: "",
     sponsors: [],
   },
   {
-    name: "Gold", // Scale .9
-    blurb: "($7.0k+) Flagship partners",
+    name: "Gold ($7.0k+)", // Scale .9
+    blurb: "",
     sponsors: [],
   },
   {
-    name: "Silver", // Scale .85
-    blurb: "($5.0k+)  Program supporters",
+    name: "Silver ($5.0k+)", // Scale .85
+    blurb: "",
     sponsors: [],
   },
   {
-    name: "Bronze", // Scale .8
-    blurb: "($2.5k+) Program supporters",
+    name: "Bronze ($2.5k+)", // Scale .8
+    blurb: "",
     sponsors: [],
   },
   {
-    name: "Copper", // Scale .75
-    blurb: "($1.0k+) Program supporters",
+    name: "Copper ($1.0k+)", // Scale .75
+    blurb: "",
     sponsors: [{
         name: "LabJack",
         logo: LabJack,
@@ -71,8 +71,8 @@ export const sponsorTiers: SponsorTier[] = [
       }],
   },
   {
-    name: "Friends", // Scale .65
-    blurb: "($1-999) Launch day friends",
+    name: "Friends ($1-999)", // Scale .65
+    blurb: "",
     sponsors: [{
         name: "Ansys",
         logo: Ansys,

@@ -41,7 +41,7 @@ const classes = twMerge(base, className)
   <section class="flex flex-col p-6 gap-1 flex-1">
     <p class="text-xs uppercase text-brand-light font-normal tracking-tight">{type}</p>
     <h3 class="text-lg text-foreground font-bold">{title}</h3>
-    <p class="text-sm text-foreground/50"><slot /></p>
+    <section><slot /></section>
     <section class="w-full h-auto flex flex-col mt-auto">
       {btnText && href && <Button href={href} variant={variant} external={external}>{btnText}</Button>}
     </section>
