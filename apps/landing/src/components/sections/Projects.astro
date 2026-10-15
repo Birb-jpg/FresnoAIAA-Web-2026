@@ -5,10 +5,17 @@ import FSAIAA from '../../../public/aiaalogo.png';
 import Ansys from '../../../public/ANSYS_logo.png';
 import { Image } from 'astro:assets';
 import LabJack from '../../../public/labjack.webp';
+import { sponsorTiers } from '../../data/sponsors';
 
 
 import ScrollingBanner from '../ui/ScrollingBanner.astro';
 import Button from '../ui/Button.astro';
+
+
+const tiers = sponsorTiers.filter(
+  (tier) => tier.sponsors.length > 0,
+);
+
 ---
 
 <Section index="01" title="PROJECTS" subheading="What we're working on right now." className="max-w-full" id="projects">
@@ -43,14 +50,25 @@ import Button from '../ui/Button.astro';
 
      <h3 id="sponsors" class="text-3xl font-normal text-foreground">Sponsors keep us going.</h3>
     
-    <ScrollingBanner speed={45} gap="gap-16" itemHeight="8rem" dim label="Our sponsors" className="py-2" pauseOnHover={false}>
-      <Image src={FSAIAA} alt="AIAA Fresno State" />
+    <ScrollingBanner speed={55} gap="gap-16" itemHeight="8rem" dim label="Our sponsors" className="py-2" pauseOnHover={true}>
+      {tiers.map((tier, i) => (
+      tier.sponsors.map((sponsor) => (
+        <a href={sponsor.href} target="_blank" rel="noopener noreferrer" class="flex h-32 items-center justify-center">
+          <Image
+            src={sponsor.logo}
+            alt={sponsor.name}
+            class="max-h-16 brightness-0 invert"
+          />
+        </a>
+      ))
+    ))}
+      <!-- <Image src={FSAIAA} alt="AIAA Fresno State" />
       <a href="https://www.ansys.com" target="_blank" rel="noopener noreferrer">
         <Image src={Ansys} alt="Ansys" class="max-h-16 brightness-0 invert" />
       </a>
       <a href="https://www.labjack.com" target="_blank" rel="noopener noreferrer">
         <Image src={LabJack} alt="LabJack" class="max-h-16 brightness-0 invert" />
-      </a>
+      </a> -->
     </ScrollingBanner>
     <section data-fadein="left" class="grid grid-cols-1 md:grid-cols-5 gap-6">
       <Card className="md:col-span-2" type="" title="To our Sponsors..." btnText="See All Sponsors" variant="outline" href="/sponsors">

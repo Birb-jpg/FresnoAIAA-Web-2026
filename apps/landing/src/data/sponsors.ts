@@ -2,6 +2,8 @@ import type { ImageMetadata } from "astro";
 
 import Ansys from "../../public/ANSYS_logo.png";
 import LabJack from "../../public/labjack.webp";
+import SolidWorks from "../../public/SolidWorks_Logo.svg";
+import SafTCab from "../../public/saf-t-cab-logo.png";
 
 export interface Sponsor {
   /** Company name — also the logo's alt text. */
@@ -55,7 +57,7 @@ export const sponsorTiers: SponsorTier[] = [
     sponsors: [],
   },
   {
-    name: "Bronze ($2.5k+)", // Scale .8
+    name: "Bronze ($2.5k+)", // Scale .75
     blurb: "",
     sponsors: [],
   },
@@ -68,18 +70,31 @@ export const sponsorTiers: SponsorTier[] = [
         href: "https://www.labjack.com",
         invert: true,
         scale: .75,
+      },
+    {
+        name: "Ansys",
+        logo: Ansys,
+        href: "https://www.ansys.com",
+        invert: true,
+        scale: .75,
+      },
+    {
+        name: "SolidWorks",
+        logo: SolidWorks,
+        href: "https://www.solidworks.com/",
+        invert: true,
+        scale: .75,
       }],
   },
   {
     name: "Friends ($1-999)", // Scale .65
     blurb: "",
     sponsors: [{
-        name: "Ansys",
-        logo: Ansys,
-        href: "https://www.ansys.com",
+        name: "Saf-T-Cab",
+        logo: SafTCab,
+        href: "https://saf-t-cab.com/",
         invert: true,
-        scale: .65,
-      }
-    ],
+        scale: .75,
+      }],
   }
 ];
